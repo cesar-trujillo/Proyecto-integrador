@@ -1,18 +1,15 @@
-## Getting Started
+# LABORATORIO DE INCIDENCIAS LAB-LIS
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## 📋 Descripción del Sistema
+Sistema de Gestión de Tickets para Laboratorio de Computación es una aplicación de consola desarrollada en Java que permite administrar eficientemente los reportes de incidencias técnicas en un entorno de laboratorio informático.
 
-## Folder Structure
+## 🎯 Funcionalidades Principales
+🎫 Generación de Tickets: Crear nuevos reportes de incidencias con categorización por tipo (Software, Hardware, Red) y prioridad (Alta, Media, Baja)
 
-The workspace contains two folders by default, where:
+👨‍💻 Asignación de Técnicos: Asignar técnicos especializados a tickets pendientes
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+📊 Gestión de Estados: Seguimiento completo del ciclo de vida del ticket (Reportado → Reparado)
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+📈 Reportes en Tiempo Real: Consulta del estado actual del laboratorio y tickets pendientes
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+📚 Historial Completo: Acceso al registro histórico de todos los tickets gestionados
